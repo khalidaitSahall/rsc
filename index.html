@@ -8,30 +8,135 @@
 body{font-family:Arial;background:#111;color:#fff;margin:0;padding:20px;text-align:center}
 h1{margin-bottom:5px}
 p{color:#bbb}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px;margin-top:20px}
-.gallery img{width:100%;border-radius:12px;border:1px solid #333}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:20px}
+.gallery img{width:100%;border-radius:12px;display:block;position:relative;z-index:2}
 .files{margin-top:30px}
 .files a{display:block;background:#222;color:#fff;padding:12px;margin:10px auto;max-width:500px;border-radius:10px;text-decoration:none}
 .files a:hover{background:#333}
+.btn-home{
+  display:inline-block;
+  background:#fff;
+  color:#111;
+  padding:12px 22px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+  margin:30px auto;
+  transition: all 0.3s ease;
+}
+.btn-home:hover{
+  background:#ddd;
+  transform: scale(1.08);
+}
+.cadre{
+  position:relative;
+  padding:16px;
+  background:#1a1a1a;
+  border-radius:16px;
+  overflow:hidden;
+}
+.rotator{
+  position:absolute;
+  top:0;left:0;right:0;bottom:0;
+  font-size:14px;
+  line-height:14px;
+  color:#fff;
+  overflow:hidden;
+  animation: dor 12s linear infinite;
+  opacity:0.9;
+}
+@keyframes dor{
+  from{transform:rotate(0deg) scale(1.3)}
+  to{transform:rotate(360deg) scale(1.3)}
+}
 </style>
 </head>
 <body>
 
 <h1>rsc</h1>
-  
 <p>▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒</p>
 
 <div class="gallery">
-  <img src="image_20261208_085550.jpg">
-  <img src="image_20261208_085550-adf-nskha-be-al3rbya.jpg">
-  <img src="image_20261208_094315.jpg">
-  <img src="image_20261208_094315-adf-nskha-3arbya.jpg">
+  <div class="cadre">
+    <div class="rotator">
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+    </div>
+    <img src="image_20261208_085550.jpg">
+  </div>
+
+  <div class="cadre">
+    <div class="rotator">
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+    </div>
+    <img src="image_20261208_085550-adf-nskha-be-al3rbya.jpg">
+  </div>
+
+  <div class="cadre">
+    <div class="rotator">
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+    </div>
+    <img src="image_20261208_094315.jpg">
+  </div>
+
+  <div class="cadre">
+    <div class="rotator">
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒<br>
+      ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒
+    </div>
+    <img src="image_20261208_094315-adf-nskha-3arbya.jpg">
+  </div>
 </div>
 
 <div class="files">
   <a href="32bit-Basic.pdf" target="_blank">📄 Telecharger PDF - 32bit-Basic</a>
   <a href="Waraqa-Bahtiya-Magnetic-Core-Memory-USB.docx" target="_blank">📝 Telecharger Word - Waraqa Bahtiya</a>
 </div>
+
+<!-- GHER HAD BUTTON WA7ED LI B9A, F LTEHT O F LWAST -->
+<a href="https://khalidaitSahall.github.io" class="btn-home">⬅ Home</a>
 
 </body>
 </html>
